@@ -8,8 +8,8 @@ Backend repo: `<BACKEND_REPO_LINK>`
 ## Deployment Links
 | Part | Platform | Link |
 |---|---|---|
-| Frontend | GitHub Pages | `https://<your-username>.github.io/gridwatch-gh-frontend/` |
-| Backend | Render | `https://<your-service>.onrender.com` |
+| Frontend | GitHub Pages | `https://<heisjoel>.github.io/gridwatch-gh-frontend/` |
+| Backend | Render | `https://gridwatch-gh-backend-xvzx.onrender.com` |
 
 ## Login Details
 | Role | Email | Password |
